@@ -1,2 +1,2 @@
-# CURSO
-Curso GIT y GITHUB
+### CURSO
+#Curso GIT y GITHUB
